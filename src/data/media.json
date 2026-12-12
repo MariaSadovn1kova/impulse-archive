@@ -1,0 +1,36 @@
+{
+  "city": {
+    "file": "ny-street.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/NY_Street_Scene.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:NY_Street_Scene.JPG",
+    "credit": "NY Street Scene — Andy C, 2008",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "collider": {
+    "file": "collider.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/CERN_LHC_Tunnel1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:CERN_LHC_Tunnel1.jpg",
+    "credit": "CERN LHC Tunnel1 — Julian Herzog, 2008; brightness edit by Soerfm",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "paper": {
+    "file": "paper.mp3",
+    "url": "https://cdn.freesound.org/previews/151/151221_140737-hq.mp3",
+    "source": "https://freesound.org/people/OwlStorm/sounds/151221/",
+    "credit": "Page Turn (2) — OwlStorm (Ashe Kirk), 2012",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "ambience": {
+    "file": "city.mp3",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/5d/Sunday_in_the_city_street_noise1.ogg/Sunday_in_the_city_street_noise1.ogg.mp3",
+    "source": "https://commons.wikimedia.org/wiki/File:Sunday_in_the_city_street_noise1.ogg",
+    "credit": "Sunday in the city street noise1 — cori, 2008 (England)",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "fallbackFile": "city.ogg",
+    "fallbackUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Sunday_in_the_city_street_noise1.ogg"
+  }
+}
