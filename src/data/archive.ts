@@ -81,7 +81,7 @@ export const characters: Character[] = [
   {
     id: "001",
     name: "Старший брат",
-    role: "Главный герой",
+    role: "Жив",
     age: "Не указано",
     residence: "Пригород Нью-Йорка",
     ability: "Рост и контроль костной материи",
@@ -94,7 +94,7 @@ export const characters: Character[] = [
   {
     id: "002",
     name: "Младший брат",
-    role: "Главный герой",
+    role: "Жив",
     age: "Не указано",
     residence: "Пригород Нью-Йорка",
     ability: "Данные не внесены",

@@ -22,15 +22,5 @@
     "credit": "Page Turn (2) — OwlStorm (Ashe Kirk), 2012",
     "license": "CC0 1.0",
     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-  },
-  "ambience": {
-    "file": "city.mp3",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/5d/Sunday_in_the_city_street_noise1.ogg/Sunday_in_the_city_street_noise1.ogg.mp3",
-    "source": "https://commons.wikimedia.org/wiki/File:Sunday_in_the_city_street_noise1.ogg",
-    "credit": "Sunday in the city street noise1 — cori, 2008 (England)",
-    "license": "Public domain",
-    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-    "fallbackFile": "city.ogg",
-    "fallbackUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Sunday_in_the_city_street_noise1.ogg"
   }
 }

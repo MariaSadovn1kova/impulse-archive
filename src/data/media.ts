@@ -16,13 +16,3 @@ export function mediaUrl(key: MediaKey) {
   const item = media[key];
   return isLocal(item.file) ? localUrl(item.file) : item.url;
 }
-
-export function ambienceSources(): string[] {
-  const { file, url, fallbackFile, fallbackUrl } = media.ambience;
-  return [
-    ...(isLocal(file) ? [localUrl(file)] : []),
-    ...(isLocal(fallbackFile) ? [localUrl(fallbackFile)] : []),
-    url,
-    fallbackUrl,
-  ];
-}
